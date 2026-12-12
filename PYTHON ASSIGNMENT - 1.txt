@@ -1,0 +1,416 @@
+PYTHON ASSIGNMENT - 1
+
+       
+QUESTION 1:- What is Python, do you know who created Python?
+
+ANSWER = Python is a popular, high-level, general-purpose programming language used to give instructions to computers.
+         It is known for its simple and easy-to-understand syntax, making it a good programming language for beginners.
+
+Guido van Rossum created Python.
+
+________________________________________________________________________________________________________________________________________________________________
+
+QUESTION 2 :- Tell me when was the first version of python released? What is the current version of Python ?
+
+1  First version of Python: Python 0.9.0.
+2  first release date: 20 February 1991.
+3  Creator: Guido van Rossum.
+4  Current version: Python 3.15.3 (as of 12 December 2026).
+
+__________________________________________________________________________________________________________________________________________________________________
+
+QUESTION 3 :-   Where is Python being used? Tell me the areas ?
+
+ANSWER = Python is used in many different industries and fields. It is one of the most widely used programming languages.
+Here are the major areas where Python is used.
+
+AIRTIFICIAL INTELLINCE (AI)
+WEB DEVELOPMENT
+DATA SCIENCE / DATA ANALYTICS
+MACHINE LEARNING 
+GAME DEVELOPMENT
+CYBERSECURITY
+____________________________________________________________________________________________________________________________________________________________________
+
+QUESTION 4 :-  . What is PEP 8, and why do developers use it?
+
+ANSWER =  PEP 8 (Python Enhancement Proposal 8) is the official style guide for writing clean, readable, and consistent Python code
+It provides a set of coding guidelines and recommendations that Python developers should follow when writing programs
+
+Why do developers use PEP 8?
+Readability: Makes code easier to read and understand.
+Consistency: Helps developers follow the same coding style.
+Maintainability: Makes code easier to update and maintain.
+Teamwork: Helps multiple developers work on the same project.
+Fewer style mistakes: Helps identify formatting and naming inconsistencies.
+_______________________________________________________________________________________________________________________________________________________________________
+
+QUESTION 5 :- What is pip and why do we use it?
+
+ANSWER =  PIP (Pip Installs Packages) is the package installer for Python. It is used to install, update, and uninstall Python packages and libraries.
+
+Developers use pip for the following reasons:
+Install packages: Install additional Python libraries.
+Update packages: Upgrade existing libraries to newer versions.
+Uninstall packages: Remove packages that are no longer required.
+Manage dependencies: Install packages required by a project.
+Save time: Reuse existing libraries instead of writing everything from scratch
+_____________________________________________________________________________________________________________________________________________________________________
+
+QUESTION 6 :-  What is the difference between high-level and low-level languages? Give an example of each ?
+
+ANSWER =  HIGH LEVEL = A high-level language is a programming language that is easy for humans to read, write, and understand
+ Example :-
+Python
+Java
+C#
+JavaScript
+
+2 = LOW LEVEL LANGUAGE = A low-level language is a programming language that is closer to the computer's hardware and machine instructions.
+EXAMPLE ;
+machine language 
+assembly language 
+_____________________________________________________________________________________________________________________________________________________________________
+
+QUESTION 7 :- What is the difference between an interpreted language and a compiled language? Explain with examples?
+
+ANSWER =  INTERPRETED LANGUAGE =  The interpreter reads and executes the program, often using an intermediate representation or bytecode rather than translating the entire source program directly into a standalone machine-code executable beforehand.
+EXAMPLE ;
+Python
+JavaScript
+Ruby
+PHP
+
+2 . COMPLIED LANGUAGE = A compiled language is a programming language in which source code is translated into machine code or another executable form by a compiler before execution.
+EXAMPLE ;
+C
+C++
+Rust
+Go
+_______________________________________________________________________________________________________________________________________________________________________
+
+QUESTION 8:-  What is the difference between statically typed and dynamically typed language? Explain with examples. 
+
+ANSWER = A statically typed language is a programming language in which variable types are checked at compile time.
+The programmer generally needs to declare the data type of a variable, and the type cannot be changed freely.
+Examples:
+Java
+C
+C++
+Go
+
+2 = The programmer does not need to explicitly declare the variable's data type. The language determines the type based on the assigned value.
+Examples:
+Python
+JavaScript
+Ruby
+PHP
+________________________________________________________________________________________________________________________________________________________________________
+
+QUESTION 9 :- What is the difference between strongly typed and weakly typed language? Explain with examples.
+
+ANSWER =  1. Strongly Typed Language = A strongly typed language strictly enforces rules when working with different data types.
+It generally does not allow operations between incompatible data types without explicit conversion.
+Examples:
+Python
+Java
+Ruby
+
+2 = 2. Weakly Typed Language = A weakly typed language allows more implicit type conversions between different data types.
+It may automatically convert one data type into another when performing certain operations.
+Examples:
+JavaScript
+PHP (in some operations)
+C (in some contexts)
+________________________________________________________________________________________________________________________________________________________________________
+
+QUESTION 11 :-   Why do we say that  C Python is compiled as well as interpreted language?
+
+ANSWER =  We say that C Python is both compiled and interpreted because it uses two steps to execute a Python program:
+Compilation: It converts Python source code into bytecode.
+Interpretation: It executes that bytecode using the Python Virtual Machine (PVM).
+
+When we run this program, C Python internally:
+Reads the Python source code.
+Checks its syntax.
+Generates an Abstract Syntax Tree (AST).
+Compiles the AST into Python bytecode.
+
+2 :  Interpretation phase
+After generating bytecode, the Python Virtual Machine (PVM) executes those instructions.
+It performs the required operations and produces the output.
+_______________________________________________________________________________________________________________________________________________________________________
+
+QUESTION 12 :-   What are the differences among C Python, PyPy, J Python, and Iron Python? Explain with
+examples.
+ANSWER =   C Python is the standard and most commonly used implementation of Python.
+
+Written mainly in C.
+Converts Python source code into bytecode.
+Executes bytecode using the Python Virtual Machine.
+Supports a large number of Python libraries and packages.
+It is the default implementation downloaded from python.org.
+ 
+2. PYPY = PyPy is an alternative implementation of Python designed to improve execution speed, particularly for programs that run for a long time.
+
+ Implemented mainly in R Python.
+Uses a Just-In-Time (JIT) compiler.
+Can optimize frequently executed code while the program is running.
+Often faster than C Python for suitable workloads.
+Compatibility with C extension modules can differ from C Python.
+
+3. J PYTHON = J Python is an implementation of Python that runs on the Java Virtual Machine (JVM).
+
+Implemented in Java.
+Runs Python code on the JVM.
+Can interact with Java classes and libraries.
+Useful when integrating Python with Java applications.
+It primarily targets Python 2.7 compatibility, rather than modern Python 3.
+
+4. IRON PYTHON = Iron Python is an implementation of Python designed for the .NET ecosystem.
+
+Implemented in C#.
+Runs on the .NET runtime.
+Can interact with .NET classes and libraries.
+Useful for integrating Python with C# and other .NET applications.
+Modern Iron Python versions support Python 3.
+______________________________________________________________________________________________________________________________________________________________________
+
+QUESTION 13 :-  What are variables and keywords in Python? Tell me Five Naming rule of variable in Python.
+
+ANSWER =  A variable is a name used to store or refer to a value in a Python program.
+In simple words, variables are used to store data such as numbers, text, and other values so that we can use them later in our program.
+
+KEYWORDS IN PYTHON : 
+Keywords are reserved words in Python that have special meanings and purposes in the programming language.
+We cannot use keywords as variable names, function names, or other identifiers.
+
+_______________________________________________________________________________________________________________________________________________________________________
+
+QUESTIOM 14 :-  What are Python's common built-in data types? Name all.
+
+ANSWER = Data types define the type of value that a variable can store or refer to in Python.
+
+Python provides several built-in data types to work with different kinds of data, such as numbers, text, collections, and Boolean values.
+
+NUMERIC TYPES
+TEXT TYPE 
+BOOLEAN TYPE
+SEQUENCE TYPE
+MAPING TYPE
+SET TYPE 
+BINARY TYPE
+NONE TYPE
+________________________________________________________________________________________________________________________________________________________________________
+
+QUESTION 15:- Explain Naming conventions. How should Python variables, functions, classes, and constants be named? Explain snake case, camelCase, Pascal Case, and UPPER_SNAKE_CASE
+(SCREAMING_SNAKE_CASE).
+
+ANSWER = NAMING CONVENTION :- Naming conventions are a set of rules and guidelines used to give meaningful names to variables, functions, classes, and constants in a Python program.
+         They help developers write clean, readable, consistent, and maintainable code.
+
+Types of Naming Conventions in Python
+There are four commonly discussed naming styles:
+snake_case
+camelCase
+PascalCase
+UPPER_SNAKE_CASE (SCREAMING_SNAKE_CASE)
+
+SNAKE CASE :- In snake_case, all letters are lowercase, and multiple words are separated by underscores (_).
+
+It is commonly used for:
+Variables
+Functions
+Methods
+Modules
+
+2. CAMEL CASE :- In camelCase, the first word starts with a lowercase letter, and every subsequent word starts with an uppercase letter. There are no spaces or underscores.
+
+3. PASCAL CASE :- In Pascal Case, every word starts with an uppercase letter, and there are no spaces or underscores.
+It is commonly used for:
+
+Class names
+Exception names
+
+4. UPPER SNAKE CASE :- In UPPER_SNAKE_CASE, all letters are uppercase, and multiple words are separated by underscores (_).
+It is commonly used for:
+
+Constants
+Configuration values
+_____________________________________________________________________________________________________________________________________________________________________________
+
+QUESTION 16:- What is the difference between type () and isinstance()? Explain with examples.
+
+ANSWER = TYPES() :-
+
+Checks the exact type of an object.
+does not consider inheritance when comparing exact object.
+Returns the object's type or class.
+Useful for identifying exact types.
+example: type(x) ==int
+
+ISINSTANCE() :-
+
+Checks whether an object belongs to a class or its subclass.
+Supports inheritance.
+Returns true or False.
+Useful for checking object compatibility.
+example: isinstance(x, int)
+
+___________________________________________________________________________________________________________________________________________________________________________
+
+question 17:-  What is the walrus operator (: =)?
+
+ANSWER  = The Walrus Operator (:=) is an assignment expression introduced in Python 3.8.
+It allows us to assign a value to a variable and use that value in the same expression.
+In simple words, the walrus operator assigns a value to a variable while also returning that value.
+It is called the walrus operator because := looks like the eyes and tusks of a walrus. 
+
+___________________________________________________________________________________________________________________________________________________________________________
+
+QUESTION 18:- What is the difference between == and is Operator? Explain with examples.
+
+ANSWER :- == OPERATORS
+
+Called equality operator.
+Checks weathers values are equal.
+Compress object values.
+Can return true for different object.
+Used for value comparison.
+EXAMPLE :- A=10
+           B=10
+PRINT(A == B)
+
+2 is OPERATORS
+
+Called identity operators.
+Checks weathers object are identical.
+Compares object identity.
+Returns true only for the same object
+Used for identity comparison
+ EXAMPLE :- a = [10, 20, 30]
+b = [10, 20, 30]
+
+print(a is b)
+___________________________________________________________________________________________________________________________________________________________________________
+
+QUESTION 19:-  What is the difference between / and // in Python? Explain with positive and negative examples.
+
+ANSWER = / DIVISION OPERATOR
+
+The / operator performs normal division and returns a floating-point result.
+example: a = 13
+         b = 3
+print(a / )
+
+output(3.3333333333)
+
+2: //- FLOOR DIVISION OPERATOR
+
+The // operator performs division and rounds the result down to the nearest whole integer value (mathematicallu, towards negative infinity).
+example: a = 10
+         b = 3
+print(a // b
+ output 3
+__________________________________________________________________________________________________________________________________________________________________________  
+
+QUESTION 20:- What is the difference between implicit and explicit type conversion? Explain with examples.
+
+ANSWER = IMPLICIT TYPE CONVERSION:-
+
+Python converts the data type automatically.
+No conversion function is required.
+Happens automatically during compatible operation.
+Also called automatic type conversion.
+5. example 20 + 5.5
+
+2. EXPLICIT TYPE CONVERSION:-
+
+programmer converts the data type manually.
+uses functions such as int(), float()and string().
+happens when the programmer requests conversion.
+also called type casting.
+example: int("10")
+__________________________________________________________________________________________________________________________________________________________________________
+
+QUESTION 21:- What are membership, identity, logical, and bitwise operators. Tell me the name of all.
+
+ANSWER = MEMBERSHIP OPERATORS:-
+Membership operators are used to check whether a value exists in a sequence, such as a list, tuple, string, or set.
+
+THERE ARE 2 MEMBERSHIP OPERATORS:
+in = checks weathers a value exists.
+2. not in = checks weathers a value does not exist. 
+
+2.) IDENTITY OPERATORS:-
+identity operators are used to check weathers are used to check weathers two variable refers to the same object in memory.
+
+THERE ARE 2 IDENTITY OPERATORS:
+is = checks weathers two variable do not refer to the same object.
+is not = checks weathers two variable do not refer t the same object.
+
+3.) LOGICAL OPERATORS :- 
+logical operators are used to combine conditional statements or reverse a Boolean condition.
+
+THERE ARE 3 LOGICAL OPERATORS :
+and : true if both condition are true.
+or : true if at least one condition is true.
+not : reverse the Boolean result.
+
+4.) BITWISE OPERATORS :-
+bitwise operators performs operations on the binary (0s and 1s) represents of integers. 
+
+THERE ARE 7 BITWISE OPERATORS:
+& = sets bit to 1 if both bits are 1.
+\| = set bit to 1 if at least one bit is 1.
+^ =  sets bit 1 if both bits are different.
+~ = inverts the bits.
+<< = shift bits to the left
+>> = shift bits to the right.
+___________________________________________________________________________________________________________________________________________________________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
